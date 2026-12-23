@@ -2,7 +2,7 @@
 
 See only what's on your ballot. Type a Washington zip code and get one short sample ballot, explained in plain English.
 
-**Try it:** https://surabhirajbhandari.github.io/ballot-ready/
+**Try it:** https://surabhirajbhandari.github.io/ballot-ready-wa/
 
 This is a design prototype from the Design Jam for Civics at the University of Washington on October 30, 2026. Our team of five asked how the Washington state voters' pamphlet could be easier for young voters to understand. We designed a new pamphlet cover with a QR code, and this phone guide for it to open.
 
